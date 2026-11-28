@@ -1,0 +1,44 @@
+[
+  {
+    "family": "Noto Sans Khmer",
+    "file": "khv-notosanskhmer.woff2",
+    "weight": 400,
+    "license": "khv-notosanskhmer-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanskhmer/NotoSansKhmer%5Bwdth%2Cwght%5D.ttf"
+  },
+  {
+    "family": "Noto Serif Khmer",
+    "file": "khv-notoserifkhmer.woff2",
+    "weight": 400,
+    "license": "khv-notoserifkhmer-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifkhmer/NotoSerifKhmer%5Bwdth%2Cwght%5D.ttf"
+  },
+  {
+    "family": "Battambang",
+    "file": "khv-battambang.woff2",
+    "weight": 400,
+    "license": "khv-battambang-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/battambang/Battambang-Regular.ttf"
+  },
+  {
+    "family": "Hanuman",
+    "file": "khv-hanuman.woff2",
+    "weight": 400,
+    "license": "khv-hanuman-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/hanuman/Hanuman%5Bwght%5D.ttf"
+  },
+  {
+    "family": "Moul",
+    "file": "khv-moul.woff2",
+    "weight": 400,
+    "license": "khv-moul-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/moul/Moul-Regular.ttf"
+  },
+  {
+    "family": "Kantumruy Pro",
+    "file": "khv-kantumruypro.woff2",
+    "weight": 400,
+    "license": "khv-kantumruypro-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/kantumruypro/KantumruyPro%5Bwght%5D.ttf"
+  }
+]
