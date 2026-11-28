@@ -8337,7 +8337,7 @@ var SHARED_MARKUP = {
     }
 
     // Any category in the import that the user doesn't have yet is registered
-    // locally AND on the sheet (manageCategory) so it isn't lost or shown as "Words".
+    // locally AND on the sheet (manageCategory) so it isn't lost or shown as "Words"
     function registerImportedCats(words) {
       // Only MY profile counts as "known": getAllCats() also lists the viewed sheet's categories in read-only mode.
       var known = {};
