@@ -1,0 +1,8 @@
+:root { --language-font: 'Noto Sans Khmer',system-ui,sans-serif; --language-cursive-font: 'Moul',serif; }
+@font-face { font-family: 'Noto Sans Khmer'; src: url('/pwa/fonts/khv-notosanskhmer.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Noto Serif Khmer'; src: url('/pwa/fonts/khv-notoserifkhmer.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Battambang'; src: url('/pwa/fonts/khv-battambang.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Hanuman'; src: url('/pwa/fonts/khv-hanuman.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Moul'; src: url('/pwa/fonts/khv-moul.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Kantumruy Pro'; src: url('/pwa/fonts/khv-kantumruypro.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+#tp-kh { line-height: 1.9; overflow-wrap: anywhere; }
