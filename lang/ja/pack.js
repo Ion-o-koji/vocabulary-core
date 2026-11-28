@@ -88,7 +88,7 @@ var pack={
   ],
   "backendSetupPending": true
 };
-// Japanese study reference. JLPT labels are common study groupings, not official published syllabuses.
+// Japanese study reference. JLPT labels are common study groupings, not official published syllabuses
 var KANA = [
  ['あいうえお',['a','i','u','e','o']],['かきくけこ',['ka','ki','ku','ke','ko']],['さしすせそ',['sa','shi','su','se','so']],
  ['たちつてと',['ta','chi','tsu','te','to']],['なにぬねの',['na','ni','nu','ne','no']],['はひふへほ',['ha','hi','fu','he','ho']],
