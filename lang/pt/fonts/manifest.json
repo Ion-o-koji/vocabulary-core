@@ -1,0 +1,23 @@
+[
+  {
+    "family": "Noto Sans",
+    "file": "ptv-notosans.woff2",
+    "weight": 400,
+    "license": "ptv-notosans-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosans/NotoSans%5Bwdth%2Cwght%5D.ttf"
+  },
+  {
+    "family": "Noto Serif",
+    "file": "ptv-notoserif.woff2",
+    "weight": 400,
+    "license": "ptv-notoserif-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserif/NotoSerif%5Bwdth%2Cwght%5D.ttf"
+  },
+  {
+    "family": "Atkinson Hyperlegible",
+    "file": "ptv-atkinsonhyperlegible.woff2",
+    "weight": 400,
+    "license": "ptv-atkinsonhyperlegible-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/atkinsonhyperlegible/AtkinsonHyperlegible-Regular.ttf"
+  }
+]
