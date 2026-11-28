@@ -1,0 +1,37 @@
+[
+  {
+    "family": "Noto Sans JP",
+    "file": "jav-notosansjp.woff2",
+    "weight": 400,
+    "license": "jav-notosansjp-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjp/NotoSansJP%5Bwght%5D.ttf"
+  },
+  {
+    "family": "Noto Serif JP",
+    "file": "jav-notoserifjp.woff2",
+    "weight": 400,
+    "license": "jav-notoserifjp-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifjp/NotoSerifJP%5Bwght%5D.ttf"
+  },
+  {
+    "family": "BIZ UDGothic",
+    "file": "jav-bizudgothic.woff2",
+    "weight": 400,
+    "license": "jav-bizudgothic-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/bizudgothic/BIZUDGothic-Regular.ttf"
+  },
+  {
+    "family": "BIZ UDMincho",
+    "file": "jav-bizudmincho.woff2",
+    "weight": 400,
+    "license": "jav-bizudmincho-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/bizudmincho/BIZUDMincho-Regular.ttf"
+  },
+  {
+    "family": "Zen Maru Gothic",
+    "file": "jav-zenmarugothic.woff2",
+    "weight": 400,
+    "license": "jav-zenmarugothic-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/zenmarugothic/ZenMaruGothic-Regular.ttf"
+  }
+]
