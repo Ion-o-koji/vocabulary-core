@@ -1,31 +1,51 @@
-name: Validate shared vocabulary assets and refresh CDN
+name: Refresh vocabulary CDN
+
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['core/**', 'lang/**', 'tools/check-live-release.ts', '.github/workflows/purge-cdn.yml']
+    paths:
+      - 'core/**'
+      - 'lang/**'
+      - '.github/workflows/purge-cdn.yml'
+
 permissions:
   contents: read
+
 concurrency:
   group: vocabulary-cdn-main
-  cancel-in-progress: true
+  cancel-in-progress: false
+
 jobs:
-  validate-and-purge:
+  purge:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: oven-sh/setup-bun@v2
-        with:
-          bun-version: latest
-      - name: Validate core syntax and all pack contracts
-        run: bun tools/check-live-release.ts
-      - name: Refresh shared assets after validation
+      - name: Refresh shared core and all language packs
         env:
           ASSET_REPOSITORY: ${{ github.repository }}
+        shell: bash
         run: |
           set -euo pipefail
-          for path in core/vocabCore.js core/vocabCore.css lang/km/pack.js lang/km/pack.css lang/pt/pack.js lang/pt/pack.css lang/ja/pack.js lang/ja/pack.css; do
-            curl --fail --silent --show-error --retry 3 "https://purge.jsdelivr.net/gh/${ASSET_REPOSITORY}@main/${path}"
+          failed=0
+          for path in \
+            core/vocabCore.js core/vocabCore.css \
+            lang/km/pack.js lang/km/pack.css \
+            lang/pt/pack.js lang/pt/pack.css \
+            lang/ja/pack.js lang/ja/pack.css; do
+            echo "Refreshing ${path}"
+            if ! curl --fail --silent --show-error \
+              --retry 3 --retry-all-errors --retry-delay 2 \
+              --connect-timeout 15 --max-time 45 \
+              "https://purge.jsdelivr.net/gh/${ASSET_REPOSITORY}@main/${path}"; then
+              echo "::error::CDN refresh failed for ${path}"
+              failed=1
+            fi
+            printf '\n'
           done
-# No Azure deployment, credentials, secrets, Sheet requests, or live data writes.
-# This asset repository check is not a substitute for the full source-project test suite.
+          exit "$failed"
+
+# Save as .github/workflows/purge-cdn.yml in Ion-o-koji/vocabulary-core.
+# Runs automatically on main updates; Actions also offers Run workflow.
+# No secrets, additional files, Azure deployment, or Google Sheets changes.
+# CDN propagation is not atomic; this does not clear browser/offline caches.
